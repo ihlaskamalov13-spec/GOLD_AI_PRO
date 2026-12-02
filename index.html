@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOLD AI PRO</title>
+<style>
+body {
+  background:#101722;
+  color:white;
+  font-family:Arial,sans-serif;
+  text-align:center;
+  padding:20px;
+}
+h1 {color:#f5c542;}
+.panel {
+  background:#1d2938;
+  padding:20px;
+  border-radius:14px;
+  max-width:500px;
+  margin:auto;
+}
+input,button {
+  width:90%;
+  padding:13px;
+  margin:8px;
+  border-radius:8px;
+  border:0;
+  box-sizing:border-box;
+}
+button {
+  background:#e9b92e;
+  font-weight:bold;
+}
+#answer {
+  white-space:pre-wrap;
+  text-align:left;
+  line-height:1.6;
+}
+</style>
+</head>
+<body>
+<h1>🥇 GOLD AI PRO</h1>
+<p>Интеллектуальный помощник по XAUUSD</p>
+<div class="panel">
+<h3>Анализ золота</h3>
+<input id="price" placeholder="Текущая цена XAUUSD">
+<input id="trend" placeholder="Тренд: BUY или SELL">
+<button onclick="analyze()">АНАЛИЗИРОВАТЬ</button>
+<div id="answer">Здесь появится результат анализа.</div>
+</div>
+<script>
+function analyze() {
+ const price=document.getElementById("price").value;
+ const trend=document.getElementById("trend").value;
+ const answer=document.getElementById("answer");
+ if(!price || !trend) {
+  answer.innerText="Введите цену и направление рынка.";
+  return;
+ }
+ answer.innerText=
+ "GOLD AI PRO\n\n"+
+ "Цена: "+price+"\n"+
+ "Направление: "+trend+"\n\n"+
+ "Проверьте на графике:\n"+
+ "• BOS\n• CHOCH\n• FVG\n• Ликвидность\n\n"+
+ "Это предварительная подсказка, а не торговый сигнал.";
+}
+</script>
+</body>
+</html>
